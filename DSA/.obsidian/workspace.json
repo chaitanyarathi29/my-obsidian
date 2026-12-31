@@ -1,0 +1,277 @@
+{
+  "main": {
+    "id": "5cc2cef6643e71ae",
+    "type": "split",
+    "children": [
+      {
+        "id": "151de9c9ea250992",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ab3743f87b7ad92a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Days/Day 04.md",
+                "mode": "preview",
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Day 04"
+            },
+            "group": "e20ff79473ae228f"
+          }
+        ]
+      },
+      {
+        "id": "a8ad91715f01a25b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5108b491ee3f0143",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "Days/Day 04.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 1,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Graph of Day 04"
+            },
+            "group": "e20ff79473ae228f"
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a17d0e5698a4dc8f",
+    "type": "split",
+    "children": [
+      {
+        "id": "c88aaf9cb08a7972",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2da37579dce84122",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "429c2a23b0b9f115",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "38979f6e24b170b1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "968eeb38396d2cb0",
+    "type": "split",
+    "children": [
+      {
+        "id": "2f3aeb02971aba83",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3929f0f0cd476b44",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Days/Day 04.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "cbea5654cf4e9091",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Days/Day 04.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "7dcdd474c07d66d7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9f1fc42588f56c92",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "af0cb1b47a5d5b43",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Days/Day 04.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "5108b491ee3f0143",
+  "lastOpenFiles": [
+    "Days/Day 05.md",
+    "Days/Day 04.md",
+    "Problems/LC 4 - Median of Two Sorted Arrays.md.tmp.35376.5a6acd917408",
+    "Problems/LC 75 - Sort Colors.md.tmp.35376.9ddbfb532f2a",
+    "Concepts/Dutch National Flag.md.tmp.35376.af78c1ab7ab8",
+    "Concepts/Two Pointers.md.tmp.35376.a52833841f1d",
+    "Concepts/Greedy.md.tmp.35376.b12b1f2959ec",
+    "Data Structures/Array.md.tmp.35376.e29224498a76",
+    "20-Day Plan.md.tmp.35376.9f9eb241b3c9",
+    "20-Day Plan.md.tmp.35376.78b1fb1fc1f4",
+    "00 Home.md.tmp.35376.3e2297b1360d",
+    "00 Home.md.tmp.35376.326398d57d4d",
+    "Problems/LC 73 - Set Matrix Zeroes.md",
+    "Problems/LC 54 - Spiral Matrix.md",
+    "Problems/LC 48 - Rotate Image.md",
+    "Problems/LC 435 - Non-overlapping Intervals.md",
+    "Problems/LC 57 - Insert Interval.md",
+    "Problems/LC 56 - Merge Intervals.md",
+    "Problems/LC 88 - Merge Sorted Array.md",
+    "Problems/LC 912 - Sort an Array.md",
+    "Concepts/Matrix Tricks.md",
+    "Concepts/Intervals.md",
+    "Concepts/Sorting.md",
+    "Days/Day 03.md",
+    "Problems/LC 4 - Median of Two Sorted Arrays.md",
+    "Problems/LC 1011 - Capacity To Ship Packages Within D Days.md",
+    "Problems/LC 875 - Koko Eating Bananas.md",
+    "Problems/LC 74 - Search a 2D Matrix.md",
+    "Problems/LC 153 - Find Minimum in Rotated Sorted Array.md",
+    "Problems/LC 33 - Search in Rotated Sorted Array.md",
+    "Problems/LC 34 - Find First and Last Position of Element in Sorted Array.md",
+    "Problems/LC 704 - Binary Search.md",
+    "Concepts/Binary Search on Answer.md",
+    "Concepts/Binary Search.md",
+    "Problems/LC 560 - Subarray Sum Equals K.md"
+  ]
+}
